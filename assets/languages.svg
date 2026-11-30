@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222">
-  <defs><style>text{font-family:'Courier New', Courier, monospace} @keyframes fi{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.c0{animation:fi .3s 0.00s ease both}.c1{animation:fi .3s 0.04s ease both}.c2{animation:fi .3s 0.08s ease both}.c3{animation:fi .3s 0.12s ease both}.c4{animation:fi .3s 0.16s ease both}.c5{animation:fi .3s 0.20s ease both}.c6{animation:fi .3s 0.24s ease both}.c7{animation:fi .3s 0.28s ease both}.c8{animation:fi .3s 0.32s ease both}.c9{animation:fi .3s 0.36s ease both}.c10{animation:fi .3s 0.40s ease both}.c11{animation:fi .3s 0.44s ease both}.c12{animation:fi .3s 0.48s ease both}.c13{animation:fi .3s 0.52s ease both}.c14{animation:fi .3s 0.56s ease both}.c15{animation:fi .3s 0.60s ease both}.c16{animation:fi .3s 0.64s ease both}.c17{animation:fi .3s 0.68s ease both}.c18{animation:fi .3s 0.72s ease both}.c19{animation:fi .3s 0.76s ease both}.c20{animation:fi .3s 0.80s ease both}.c21{animation:fi .3s 0.84s ease both}.c22{animation:fi .3s 0.88s ease both}.c23{animation:fi .3s 0.92s ease both}.c24{animation:fi .3s 0.96s ease both}.c25{animation:fi .3s 1.00s ease both}.c26{animation:fi .3s 1.04s ease both}.c27{animation:fi .3s 1.08s ease both}.c28{animation:fi .3s 1.12s ease both}.c29{animation:fi .3s 1.16s ease both}</style></defs>
+  <defs><style>text{font-family:'Courier New', Courier, monospace} @keyframes fi{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}.c0{animation:fi .3s 0.00s ease both}.c1{animation:fi .3s 0.04s ease both}.c2{animation:fi .3s 0.08s ease both}.c3{animation:fi .3s 0.12s ease both}.c4{animation:fi .3s 0.16s ease both}.c5{animation:fi .3s 0.20s ease both}.c6{animation:fi .3s 0.24s ease both}.c7{animation:fi .3s 0.28s ease both}.c8{animation:fi .3s 0.32s ease both}.c9{animation:fi .3s 0.36s ease both}.c10{animation:fi .3s 0.40s ease both}.c11{animation:fi .3s 0.44s ease both}.c12{animation:fi .3s 0.48s ease both}.c13{animation:fi .3s 0.52s ease both}.c14{animation:fi .3s 0.56s ease both}.c15{animation:fi .3s 0.60s ease both}.c16{animation:fi .3s 0.64s ease both}.c17{animation:fi .3s 0.68s ease both}.c18{animation:fi .3s 0.72s ease both}.c19{animation:fi .3s 0.76s ease both}.c20{animation:fi .3s 0.80s ease both}.c21{animation:fi .3s 0.84s ease both}.c22{animation:fi .3s 0.88s ease both}.c23{animation:fi .3s 0.92s ease both}.c24{animation:fi .3s 0.96s ease both}.c25{animation:fi .3s 1.00s ease both}.c26{animation:fi .3s 1.04s ease both}.c27{animation:fi .3s 1.08s ease both}.c28{animation:fi .3s 1.12s ease both}.c29{animation:fi .3s 1.16s ease both}.c30{animation:fi .3s 1.20s ease both}.c31{animation:fi .3s 1.24s ease both}.c32{animation:fi .3s 1.28s ease both}.c33{animation:fi .3s 1.32s ease both}</style></defs>
 <rect width="900" height="222" fill="#0d1117" rx="10"/>
 <rect x="1" y="1" width="898" height="220" fill="none" stroke="#21262d" stroke-width="1" rx="10"/>
 <rect width="900" height="36" fill="#161b22" rx="10"/>
@@ -29,134 +29,154 @@
   <text x="249.99999999999997" y="74" font-size="14" fill="#c9d1d9">OCaml</text>
 </g>
 <g class="c4">
-  <rect x="311.0" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#e34c26" stroke-width="1.5"/>
-  <circle cx="325.0" cy="70" r="4" fill="#e34c26"/>
-  <text x="333.0" y="74" font-size="14" fill="#c9d1d9">HTML</text>
+  <rect x="311.0" y="56" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#f1e05a" stroke-width="1.5"/>
+  <circle cx="325.0" cy="70" r="4" fill="#f1e05a"/>
+  <text x="333.0" y="74" font-size="14" fill="#c9d1d9">JavaScript</text>
 </g>
 <g class="c5">
-  <rect x="385.4" y="56" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#3178c6" stroke-width="1.5"/>
-  <circle cx="399.4" cy="70" r="4" fill="#3178c6"/>
-  <text x="407.4" y="74" font-size="14" fill="#c9d1d9">TypeScript</text>
+  <rect x="437.0" y="56" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#3178c6" stroke-width="1.5"/>
+  <circle cx="451.0" cy="70" r="4" fill="#3178c6"/>
+  <text x="459.0" y="74" font-size="14" fill="#c9d1d9">TypeScript</text>
 </g>
 <g class="c6">
-  <rect x="511.4" y="56" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#f1e05a" stroke-width="1.5"/>
-  <circle cx="525.4" cy="70" r="4" fill="#f1e05a"/>
-  <text x="533.4" y="74" font-size="14" fill="#c9d1d9">JavaScript</text>
+  <rect x="563.0" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#e34c26" stroke-width="1.5"/>
+  <circle cx="577.0" cy="70" r="4" fill="#e34c26"/>
+  <text x="585.0" y="74" font-size="14" fill="#c9d1d9">HTML</text>
 </g>
 <g class="c7">
-  <rect x="637.4" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#b07219" stroke-width="1.5"/>
-  <circle cx="651.4" cy="70" r="4" fill="#b07219"/>
-  <text x="659.4" y="74" font-size="14" fill="#c9d1d9">Java</text>
+  <rect x="637.4" y="56" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="651.4" cy="70" r="4" fill="#ededed"/>
+  <text x="659.4" y="74" font-size="14" fill="#c9d1d9">Vue</text>
 </g>
 <g class="c8">
-  <rect x="711.8" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#0298c3" stroke-width="1.5"/>
-  <circle cx="725.8" cy="70" r="4" fill="#0298c3"/>
-  <text x="733.8" y="74" font-size="14" fill="#c9d1d9">Perl</text>
+  <rect x="703.1999999999999" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#b07219" stroke-width="1.5"/>
+  <circle cx="717.1999999999999" cy="70" r="4" fill="#b07219"/>
+  <text x="725.1999999999999" y="74" font-size="14" fill="#c9d1d9">Java</text>
 </g>
 <g class="c9">
-  <rect x="786.1999999999999" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#00B4AB" stroke-width="1.5"/>
-  <circle cx="800.1999999999999" cy="70" r="4" fill="#00B4AB"/>
-  <text x="808.1999999999999" y="74" font-size="14" fill="#c9d1d9">Dart</text>
+  <rect x="777.5999999999999" y="56" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#0298c3" stroke-width="1.5"/>
+  <circle cx="791.5999999999999" cy="70" r="4" fill="#0298c3"/>
+  <text x="799.5999999999999" y="74" font-size="14" fill="#c9d1d9">Perl</text>
 </g>
 <g class="c10">
-  <rect x="22" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#00ADD8" stroke-width="1.5"/>
-  <circle cx="36" cy="108" r="4" fill="#00ADD8"/>
-  <text x="44" y="112" font-size="14" fill="#c9d1d9">Go</text>
+  <rect x="22" y="94" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#00B4AB" stroke-width="1.5"/>
+  <circle cx="36" cy="108" r="4" fill="#00B4AB"/>
+  <text x="44" y="112" font-size="14" fill="#c9d1d9">Dart</text>
 </g>
 <g class="c11">
-  <rect x="79.2" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#663399" stroke-width="1.5"/>
-  <circle cx="93.2" cy="108" r="4" fill="#663399"/>
-  <text x="101.2" y="112" font-size="14" fill="#c9d1d9">CSS</text>
+  <rect x="96.4" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#00ADD8" stroke-width="1.5"/>
+  <circle cx="110.4" cy="108" r="4" fill="#00ADD8"/>
+  <text x="118.4" y="112" font-size="14" fill="#c9d1d9">Go</text>
 </g>
 <g class="c12">
-  <rect x="145.0" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
-  <circle cx="159.0" cy="108" r="4" fill="#427819"/>
-  <text x="167.0" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
+  <rect x="153.60000000000002" y="94" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#dea584" stroke-width="1.5"/>
+  <circle cx="167.60000000000002" cy="108" r="4" fill="#dea584"/>
+  <text x="175.60000000000002" y="112" font-size="14" fill="#c9d1d9">Rust</text>
 </g>
 <g class="c13">
-  <rect x="253.8" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="267.8" cy="108" r="4" fill="#ededed"/>
-  <text x="275.8" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
+  <rect x="228.00000000000003" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#663399" stroke-width="1.5"/>
+  <circle cx="242.00000000000003" cy="108" r="4" fill="#663399"/>
+  <text x="250.00000000000003" y="112" font-size="14" fill="#c9d1d9">CSS</text>
 </g>
 <g class="c14">
-  <rect x="388.4" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
-  <circle cx="402.4" cy="108" r="4" fill="#000080"/>
-  <text x="410.4" y="112" font-size="14" fill="#c9d1d9">Lua</text>
+  <rect x="293.8" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
+  <circle cx="307.8" cy="108" r="4" fill="#427819"/>
+  <text x="315.8" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
 </g>
 <g class="c15">
-  <rect x="454.2" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
-  <circle cx="468.2" cy="108" r="4" fill="#4F5D95"/>
-  <text x="476.2" y="112" font-size="14" fill="#c9d1d9">PHP</text>
+  <rect x="402.6" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="416.6" cy="108" r="4" fill="#ededed"/>
+  <text x="424.6" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
 </g>
 <g class="c16">
-  <rect x="520.0" y="94" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#89e051" stroke-width="1.5"/>
-  <circle cx="534.0" cy="108" r="4" fill="#89e051"/>
-  <text x="542.0" y="112" font-size="14" fill="#c9d1d9">Shell</text>
+  <rect x="537.2" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
+  <circle cx="551.2" cy="108" r="4" fill="#000080"/>
+  <text x="559.2" y="112" font-size="14" fill="#c9d1d9">Lua</text>
 </g>
 <g class="c17">
-  <rect x="603.0" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#178600" stroke-width="1.5"/>
-  <circle cx="617.0" cy="108" r="4" fill="#178600"/>
-  <text x="625.0" y="112" font-size="14" fill="#c9d1d9">C#</text>
+  <rect x="603.0" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
+  <circle cx="617.0" cy="108" r="4" fill="#4F5D95"/>
+  <text x="625.0" y="112" font-size="14" fill="#c9d1d9">PHP</text>
 </g>
 <g class="c18">
-  <rect x="660.2" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="674.2" cy="108" r="4" fill="#ededed"/>
-  <text x="682.2" y="112" font-size="14" fill="#c9d1d9">VBScript</text>
+  <rect x="668.8" y="94" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#89e051" stroke-width="1.5"/>
+  <circle cx="682.8" cy="108" r="4" fill="#89e051"/>
+  <text x="690.8" y="112" font-size="14" fill="#c9d1d9">Shell</text>
 </g>
 <g class="c19">
-  <rect x="769.0" y="94" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="783.0" cy="108" r="4" fill="#ededed"/>
-  <text x="791.0" y="112" font-size="14" fill="#c9d1d9">Ruby</text>
+  <rect x="751.8" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#178600" stroke-width="1.5"/>
+  <circle cx="765.8" cy="108" r="4" fill="#178600"/>
+  <text x="773.8" y="112" font-size="14" fill="#c9d1d9">C#</text>
 </g>
 <g class="c20">
-  <rect x="22" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <rect x="22" y="132" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
   <circle cx="36" cy="146" r="4" fill="#ededed"/>
-  <text x="44" y="150" font-size="14" fill="#c9d1d9">Pawn</text>
+  <text x="44" y="150" font-size="14" fill="#c9d1d9">VBScript</text>
 </g>
 <g class="c21">
-  <rect x="96.4" y="132" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="110.4" cy="146" r="4" fill="#ededed"/>
-  <text x="118.4" y="150" font-size="14" fill="#c9d1d9">Lex</text>
+  <rect x="130.8" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="144.8" cy="146" r="4" fill="#ededed"/>
+  <text x="152.8" y="150" font-size="14" fill="#c9d1d9">Ruby</text>
 </g>
 <g class="c22">
-  <rect x="162.2" y="132" width="83.6" height="28" rx="14" fill="#0d1117" stroke="#F18E33" stroke-width="1.5"/>
-  <circle cx="176.2" cy="146" r="4" fill="#F18E33"/>
-  <text x="184.2" y="150" font-size="14" fill="#c9d1d9">Kotlin</text>
+  <rect x="205.20000000000002" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="219.20000000000002" cy="146" r="4" fill="#ededed"/>
+  <text x="227.20000000000002" y="150" font-size="14" fill="#c9d1d9">Pawn</text>
 </g>
 <g class="c23">
-  <rect x="253.79999999999998" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#384d54" stroke-width="1.5"/>
-  <circle cx="267.79999999999995" cy="146" r="4" fill="#384d54"/>
-  <text x="275.79999999999995" y="150" font-size="14" fill="#c9d1d9">Dockerfile</text>
+  <rect x="279.6" y="132" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="293.6" cy="146" r="4" fill="#ededed"/>
+  <text x="301.6" y="150" font-size="14" fill="#c9d1d9">Lex</text>
 </g>
 <g class="c24">
-  <rect x="379.79999999999995" y="132" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="393.79999999999995" cy="146" r="4" fill="#ededed"/>
-  <text x="401.79999999999995" y="150" font-size="14" fill="#c9d1d9">Vue</text>
+  <rect x="345.40000000000003" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#c6538c" stroke-width="1.5"/>
+  <circle cx="359.40000000000003" cy="146" r="4" fill="#c6538c"/>
+  <text x="367.40000000000003" y="150" font-size="14" fill="#c9d1d9">SCSS</text>
 </g>
 <g class="c25">
-  <rect x="445.59999999999997" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#012456" stroke-width="1.5"/>
-  <circle cx="459.59999999999997" cy="146" r="4" fill="#012456"/>
-  <text x="467.59999999999997" y="150" font-size="14" fill="#c9d1d9">PowerShell</text>
+  <rect x="419.80000000000007" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#012456" stroke-width="1.5"/>
+  <circle cx="433.80000000000007" cy="146" r="4" fill="#012456"/>
+  <text x="441.80000000000007" y="150" font-size="14" fill="#c9d1d9">PowerShell</text>
 </g>
 <g class="c26">
-  <rect x="571.5999999999999" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#c6538c" stroke-width="1.5"/>
-  <circle cx="585.5999999999999" cy="146" r="4" fill="#c6538c"/>
-  <text x="593.5999999999999" y="150" font-size="14" fill="#c9d1d9">SCSS</text>
+  <rect x="545.8000000000001" y="132" width="83.6" height="28" rx="14" fill="#0d1117" stroke="#F18E33" stroke-width="1.5"/>
+  <circle cx="559.8000000000001" cy="146" r="4" fill="#F18E33"/>
+  <text x="567.8000000000001" y="150" font-size="14" fill="#c9d1d9">Kotlin</text>
 </g>
 <g class="c27">
-  <rect x="645.9999999999999" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#878787" stroke-width="1.5"/>
-  <circle cx="659.9999999999999" cy="146" r="4" fill="#878787"/>
-  <text x="667.9999999999999" y="150" font-size="14" fill="#c9d1d9">Hack</text>
+  <rect x="637.4000000000001" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="651.4000000000001" cy="146" r="4" fill="#ededed"/>
+  <text x="659.4000000000001" y="150" font-size="14" fill="#c9d1d9">Handlebars</text>
 </g>
 <g class="c28">
-  <rect x="720.3999999999999" y="132" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="734.3999999999999" cy="146" r="4" fill="#ededed"/>
-  <text x="742.3999999999999" y="150" font-size="14" fill="#c9d1d9">Swift</text>
+  <rect x="22" y="170" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#384d54" stroke-width="1.5"/>
+  <circle cx="36" cy="184" r="4" fill="#384d54"/>
+  <text x="44" y="188" font-size="14" fill="#c9d1d9">Dockerfile</text>
 </g>
 <g class="c29">
-  <rect x="22" y="170" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#a52a22" stroke-width="1.5"/>
-  <circle cx="36" cy="184" r="4" fill="#a52a22"/>
-  <text x="44" y="188" font-size="14" fill="#c9d1d9">Jinja</text>
+  <rect x="148.0" y="170" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="162.0" cy="184" r="4" fill="#ededed"/>
+  <text x="170.0" y="188" font-size="14" fill="#c9d1d9">Go Template</text>
+</g>
+<g class="c30">
+  <rect x="282.6" y="170" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="296.6" cy="184" r="4" fill="#ededed"/>
+  <text x="304.6" y="188" font-size="14" fill="#c9d1d9">Pug</text>
+</g>
+<g class="c31">
+  <rect x="348.40000000000003" y="170" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#878787" stroke-width="1.5"/>
+  <circle cx="362.40000000000003" cy="184" r="4" fill="#878787"/>
+  <text x="370.40000000000003" y="188" font-size="14" fill="#c9d1d9">Hack</text>
+</g>
+<g class="c32">
+  <rect x="422.80000000000007" y="170" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="436.80000000000007" cy="184" r="4" fill="#ededed"/>
+  <text x="444.80000000000007" y="188" font-size="14" fill="#c9d1d9">Swift</text>
+</g>
+<g class="c33">
+  <rect x="505.80000000000007" y="170" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#a52a22" stroke-width="1.5"/>
+  <circle cx="519.8000000000001" cy="184" r="4" fill="#a52a22"/>
+  <text x="527.8000000000001" y="188" font-size="14" fill="#c9d1d9">Jinja</text>
 </g>
 
 </svg>
