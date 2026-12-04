@@ -54,7 +54,7 @@
   <circle cx="24" cy="263" r="5" fill="#56d364"/>
   <text x="44"  y="267" font-size="13" fill="#8b949e">vatesfr/xen-orchestra</text>
   <text x="270" y="267" font-size="13" fill="#c9d1d9">fix(rest-api): add missing MCP exposure on 5 endpoints</text>
-  <text x="882"  y="267" font-size="12" fill="#484f58" text-anchor="end">2026-12-01</text>
+  <text x="882"  y="267" font-size="12" fill="#484f58" text-anchor="end">2026-12-03</text>
 </g>
 <line x1="1" y1="278" x2="899" y2="278" stroke="#21262d" stroke-width="0.5"/>
 <g class="r5">
