@@ -79,24 +79,24 @@
   <text x="250.00000000000003" y="112" font-size="14" fill="#c9d1d9">CSS</text>
 </g>
 <g class="c14">
-  <rect x="293.8" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
-  <circle cx="307.8" cy="108" r="4" fill="#427819"/>
-  <text x="315.8" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
+  <rect x="293.8" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
+  <circle cx="307.8" cy="108" r="4" fill="#4F5D95"/>
+  <text x="315.8" y="112" font-size="14" fill="#c9d1d9">PHP</text>
 </g>
 <g class="c15">
-  <rect x="402.6" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="416.6" cy="108" r="4" fill="#ededed"/>
-  <text x="424.6" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
+  <rect x="359.6" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
+  <circle cx="373.6" cy="108" r="4" fill="#427819"/>
+  <text x="381.6" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
 </g>
 <g class="c16">
-  <rect x="537.2" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
-  <circle cx="551.2" cy="108" r="4" fill="#000080"/>
-  <text x="559.2" y="112" font-size="14" fill="#c9d1d9">Lua</text>
+  <rect x="468.40000000000003" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="482.40000000000003" cy="108" r="4" fill="#ededed"/>
+  <text x="490.40000000000003" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
 </g>
 <g class="c17">
-  <rect x="603.0" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
-  <circle cx="617.0" cy="108" r="4" fill="#4F5D95"/>
-  <text x="625.0" y="112" font-size="14" fill="#c9d1d9">PHP</text>
+  <rect x="603.0" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
+  <circle cx="617.0" cy="108" r="4" fill="#000080"/>
+  <text x="625.0" y="112" font-size="14" fill="#c9d1d9">Lua</text>
 </g>
 <g class="c18">
   <rect x="668.8" y="94" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#89e051" stroke-width="1.5"/>
