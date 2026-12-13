@@ -9,14 +9,14 @@
 <text x="868" y="23" font-size="13" fill="#484f58" text-anchor="end">□</text>
 <text x="850" y="23" font-size="13" fill="#484f58" text-anchor="end">─</text>
 <text x="22" y="69" font-size="15" fill="#58a6ff" font-weight="bold">Beam-RemotePlus-Mod</text>
-<text x="878" y="69" font-size="13" fill="#bc8cff" text-anchor="end">★ 6</text>
+<text x="878" y="69" font-size="13" fill="#bc8cff" text-anchor="end">★ 7</text>
 <rect x="788.8000000000001" y="57" width="47.4" height="15" rx="7" fill="#0d1117" stroke="#000080" stroke-width="1"/>
 <circle cx="797.8000000000001" cy="65" r="3" fill="#000080"/>
 <text x="804.8000000000001" y="69" font-size="11" fill="#c9d1d9">Lua</text>
 <text x="22" y="88" font-size="13" fill="#8b949e">BeamNG.drive mod: advanced phone remote control with analog pedals, rich live telemetry, d</text>
 <line x1="22" y1="102" x2="878" y2="102" stroke="#21262d" stroke-width="0.5"/>
 <text x="22" y="121" font-size="15" fill="#58a6ff" font-weight="bold">Beam-RemotePlus-Mobile</text>
-<text x="878" y="121" font-size="13" fill="#bc8cff" text-anchor="end">★ 5</text>
+<text x="878" y="121" font-size="13" fill="#bc8cff" text-anchor="end">★ 6</text>
 <rect x="781.0" y="109" width="55.2" height="15" rx="7" fill="#0d1117" stroke="#00B4AB" stroke-width="1"/>
 <circle cx="790.0" cy="117" r="3" fill="#00B4AB"/>
 <text x="797.0" y="121" font-size="11" fill="#c9d1d9">Dart</text>
