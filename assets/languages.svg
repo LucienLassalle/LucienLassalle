@@ -69,44 +69,44 @@
   <text x="118.4" y="112" font-size="14" fill="#c9d1d9">Go</text>
 </g>
 <g class="c12">
-  <rect x="153.60000000000002" y="94" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#dea584" stroke-width="1.5"/>
-  <circle cx="167.60000000000002" cy="108" r="4" fill="#dea584"/>
-  <text x="175.60000000000002" y="112" font-size="14" fill="#c9d1d9">Rust</text>
+  <rect x="153.60000000000002" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#663399" stroke-width="1.5"/>
+  <circle cx="167.60000000000002" cy="108" r="4" fill="#663399"/>
+  <text x="175.60000000000002" y="112" font-size="14" fill="#c9d1d9">CSS</text>
 </g>
 <g class="c13">
-  <rect x="228.00000000000003" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#663399" stroke-width="1.5"/>
-  <circle cx="242.00000000000003" cy="108" r="4" fill="#663399"/>
-  <text x="250.00000000000003" y="112" font-size="14" fill="#c9d1d9">CSS</text>
+  <rect x="219.40000000000003" y="94" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#dea584" stroke-width="1.5"/>
+  <circle cx="233.40000000000003" cy="108" r="4" fill="#dea584"/>
+  <text x="241.40000000000003" y="112" font-size="14" fill="#c9d1d9">Rust</text>
 </g>
 <g class="c14">
-  <rect x="293.8" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
-  <circle cx="307.8" cy="108" r="4" fill="#4F5D95"/>
-  <text x="315.8" y="112" font-size="14" fill="#c9d1d9">PHP</text>
+  <rect x="293.80000000000007" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#4F5D95" stroke-width="1.5"/>
+  <circle cx="307.80000000000007" cy="108" r="4" fill="#4F5D95"/>
+  <text x="315.80000000000007" y="112" font-size="14" fill="#c9d1d9">PHP</text>
 </g>
 <g class="c15">
-  <rect x="359.6" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
-  <circle cx="373.6" cy="108" r="4" fill="#427819"/>
-  <text x="381.6" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
+  <rect x="359.6000000000001" y="94" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#427819" stroke-width="1.5"/>
+  <circle cx="373.6000000000001" cy="108" r="4" fill="#427819"/>
+  <text x="381.6000000000001" y="112" font-size="14" fill="#c9d1d9">Makefile</text>
 </g>
 <g class="c16">
-  <rect x="468.40000000000003" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
-  <circle cx="482.40000000000003" cy="108" r="4" fill="#ededed"/>
-  <text x="490.40000000000003" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
+  <rect x="468.4000000000001" y="94" width="126.6" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
+  <circle cx="482.4000000000001" cy="108" r="4" fill="#ededed"/>
+  <text x="490.4000000000001" y="112" font-size="14" fill="#c9d1d9">Objective-C</text>
 </g>
 <g class="c17">
-  <rect x="603.0" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
-  <circle cx="617.0" cy="108" r="4" fill="#000080"/>
-  <text x="625.0" y="112" font-size="14" fill="#c9d1d9">Lua</text>
+  <rect x="603.0000000000001" y="94" width="57.8" height="28" rx="14" fill="#0d1117" stroke="#000080" stroke-width="1.5"/>
+  <circle cx="617.0000000000001" cy="108" r="4" fill="#000080"/>
+  <text x="625.0000000000001" y="112" font-size="14" fill="#c9d1d9">Lua</text>
 </g>
 <g class="c18">
-  <rect x="668.8" y="94" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#89e051" stroke-width="1.5"/>
-  <circle cx="682.8" cy="108" r="4" fill="#89e051"/>
-  <text x="690.8" y="112" font-size="14" fill="#c9d1d9">Shell</text>
+  <rect x="668.8000000000001" y="94" width="75.0" height="28" rx="14" fill="#0d1117" stroke="#89e051" stroke-width="1.5"/>
+  <circle cx="682.8000000000001" cy="108" r="4" fill="#89e051"/>
+  <text x="690.8000000000001" y="112" font-size="14" fill="#c9d1d9">Shell</text>
 </g>
 <g class="c19">
-  <rect x="751.8" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#178600" stroke-width="1.5"/>
-  <circle cx="765.8" cy="108" r="4" fill="#178600"/>
-  <text x="773.8" y="112" font-size="14" fill="#c9d1d9">C#</text>
+  <rect x="751.8000000000001" y="94" width="49.2" height="28" rx="14" fill="#0d1117" stroke="#178600" stroke-width="1.5"/>
+  <circle cx="765.8000000000001" cy="108" r="4" fill="#178600"/>
+  <text x="773.8000000000001" y="112" font-size="14" fill="#c9d1d9">C#</text>
 </g>
 <g class="c20">
   <rect x="22" y="132" width="100.8" height="28" rx="14" fill="#0d1117" stroke="#ededed" stroke-width="1.5"/>
