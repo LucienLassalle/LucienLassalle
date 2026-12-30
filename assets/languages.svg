@@ -129,14 +129,14 @@
   <text x="301.6" y="150" font-size="14" fill="#c9d1d9">Lex</text>
 </g>
 <g class="c24">
-  <rect x="345.40000000000003" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#c6538c" stroke-width="1.5"/>
-  <circle cx="359.40000000000003" cy="146" r="4" fill="#c6538c"/>
-  <text x="367.40000000000003" y="150" font-size="14" fill="#c9d1d9">SCSS</text>
+  <rect x="345.40000000000003" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#012456" stroke-width="1.5"/>
+  <circle cx="359.40000000000003" cy="146" r="4" fill="#012456"/>
+  <text x="367.40000000000003" y="150" font-size="14" fill="#c9d1d9">PowerShell</text>
 </g>
 <g class="c25">
-  <rect x="419.80000000000007" y="132" width="118.0" height="28" rx="14" fill="#0d1117" stroke="#012456" stroke-width="1.5"/>
-  <circle cx="433.80000000000007" cy="146" r="4" fill="#012456"/>
-  <text x="441.80000000000007" y="150" font-size="14" fill="#c9d1d9">PowerShell</text>
+  <rect x="471.40000000000003" y="132" width="66.4" height="28" rx="14" fill="#0d1117" stroke="#c6538c" stroke-width="1.5"/>
+  <circle cx="485.40000000000003" cy="146" r="4" fill="#c6538c"/>
+  <text x="493.40000000000003" y="150" font-size="14" fill="#c9d1d9">SCSS</text>
 </g>
 <g class="c26">
   <rect x="545.8000000000001" y="132" width="83.6" height="28" rx="14" fill="#0d1117" stroke="#F18E33" stroke-width="1.5"/>
